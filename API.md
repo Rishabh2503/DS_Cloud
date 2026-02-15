@@ -24,7 +24,7 @@ Content-Type: application/json
 {
   "name": "John Doe",
   "email": "john@example.com",
-  "phone": "9876543210",
+  "phone": "9336076427",
   "password": "securePassword123",
   "address": "123 Main St",
   "city": "Mumbai",
@@ -44,7 +44,7 @@ Content-Type: application/json
       "_id": "60d5ec49c1234567890abcde",
       "name": "John Doe",
       "email": "john@example.com",
-      "phone": "9876543210",
+      "phone": "9336076427",
       "address": "123 Main St",
       "city": "Mumbai",
       "pincode": "400001",
@@ -81,7 +81,7 @@ Authorization: Bearer <token>
     "_id": "60d5ec49c1234567890abcde",
     "name": "John Doe",
     "email": "john@example.com",
-    "phone": "9876543210",
+    "phone": "9336076427",
     "address": "123 Main St",
     "city": "Mumbai",
     "pincode": "400001",
@@ -186,7 +186,7 @@ Content-Type: application/json
     }
   ],
   "deliveryAddress": "123 Main St, Mumbai",
-  "phone": "9876543210",
+  "phone": "9336076427",
   "paymentMethod": "card"
 }
 ```
@@ -210,7 +210,7 @@ Content-Type: application/json
     "totalPrice": 598,
     "status": "pending",
     "deliveryAddress": "123 Main St, Mumbai",
-    "phone": "9876543210",
+    "phone": "9336076427",
     "paymentMethod": "card",
     "paymentStatus": "pending",
     "estimatedDeliveryTime": "2024-01-15T11:30:00Z",
@@ -383,7 +383,7 @@ fetch('http://localhost:5000/api/orders', {
   body: JSON.stringify({
     items: [{menuItemId: '...', quantity: 2}],
     deliveryAddress: '123 Main St',
-    phone: '9876543210',
+    phone: '9336076427',
     paymentMethod: 'card'
   })
 })
@@ -399,7 +399,7 @@ curl -X POST http://localhost:5000/api/auth/register \
   -d '{
     "name": "John",
     "email": "john@example.com",
-    "phone": "9876543210",
+    "phone": "9336076427",
     "password": "pass123",
     "address": "123 Main",
     "city": "Mumbai",

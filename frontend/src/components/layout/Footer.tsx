@@ -124,7 +124,7 @@ export const Footer: React.FC = () => {
               </div>
               <div className="flex items-center gap-3">
                 <span className="text-xl">📞</span>
-                <a href="tel:+919876543210" className="text-sm hover:text-orange-400 transition-colors">
+                <a href="tel:+919336076427" className="text-sm hover:text-orange-400 transition-colors">
                   +91 9876 543 210
                 </a>
               </div>
@@ -173,7 +173,7 @@ export const Footer: React.FC = () => {
       {/* Floating action */}
       <div className="fixed bottom-6 right-6 z-40 space-y-3">
         <a
-          href="https://wa.me/919876543210"
+          href="https://wa.me/919336076427"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center justify-center w-14 h-14 bg-green-500 hover:bg-green-600 text-white rounded-full shadow-lg transition-all duration-200 transform hover:scale-110"

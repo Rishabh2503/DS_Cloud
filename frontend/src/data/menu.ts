@@ -5,7 +5,7 @@ export const RESTAURANT_INFO = {
   description: 'Authentic homemade Banarasi food prepared with love. Fresh, healthy, and delicious meals delivered to your doorstep.',
   slogan: 'Made with Love, Served with Care',
   location: 'Varanasi, Uttar Pradesh',
-  phone: '+91 9876543210',
+  phone: '+91 9336076427',
   email: 'hello@banarasidesikhana.com',
   hours: '8 AM - 11 PM, Daily',
   keywords: ['Banarasi food', 'homemade food', 'healthy breakfast', 'vegetarian', 'parathas', 'Indian breakfast', 'food delivery'],
