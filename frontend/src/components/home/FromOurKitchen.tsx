@@ -22,7 +22,7 @@ export const FromOurKitchen: React.FC = () => {
             <div className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-shadow">
               <div className="text-center">
                 <div className="w-32 h-32 mx-auto mb-6 bg-gradient-to-br from-purple-500 via-orange-500 to-red-500 rounded-full overflow-hidden shadow-lg">
-                  <img src="/src/assets/mom icons/2.png" alt="Mother cooking" className="w-full h-full object-contain" />
+                  <img src="/assets/mom icons/2.png" alt="Mother cooking" className="w-full h-full object-contain" />
                 </div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-3">माँ के हाथ का खाना</h3>
                 <p className="text-gray-700 leading-relaxed">
@@ -65,7 +65,7 @@ export const FromOurKitchen: React.FC = () => {
             <div className="grid grid-cols-2 gap-4">
               {/* Image 1 */}
               <div className="relative bg-gradient-to-br from-purple-100 to-orange-50 rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow h-64 flex items-center justify-center overflow-hidden">
-                <img src="/src/assets/mom icons/1.png" alt="Mother cooking" className="w-full h-full object-contain" />
+                <img src="/assets/mom icons/1.png" alt="Mother cooking" className="w-full h-full object-contain" />
                 <div className="absolute inset-0 bg-black bg-opacity-30 hover:bg-opacity-0 transition-all flex items-center justify-center">
                   <p className="text-white font-bold text-center drop-shadow-lg">Cooking with<br/>Heart & Soul</p>
                 </div>
@@ -73,7 +73,7 @@ export const FromOurKitchen: React.FC = () => {
 
               {/* Image 2 */}
               <div className="relative bg-gradient-to-br from-green-100 to-yellow-50 rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow h-64 flex items-center justify-center overflow-hidden">
-                <img src="/src/assets/mom icons/3.png" alt="Mother special" className="w-full h-full object-contain" />
+                <img src="/assets/mom icons/3.png" alt="Mother special" className="w-full h-full object-contain" />
                 <div className="absolute inset-0 bg-black bg-opacity-30 hover:bg-opacity-0 transition-all flex items-center justify-center">
                   <p className="text-white font-bold text-center drop-shadow-lg">Traditional<br/>Banarasi Recipes</p>
                 </div>
