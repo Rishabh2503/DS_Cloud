@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+.idea/
+.vscode/
+*.log
+coverage/
+# Documentation & Setup Instructions
+MONGODB_SETUP.md
+QUICK_MONGODB_SETUP.md
+GITHUB_DEPLOYMENT.md
+DEPLOY_NOW.md
+READY_FOR_GITHUB.md
+MOTHER_IMAGES_ADDED.md
+VISUAL_HOMEPAGE_GUIDE.md
