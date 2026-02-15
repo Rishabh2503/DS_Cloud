@@ -113,7 +113,7 @@ export const Hero: React.FC = () => {
                   <div className='w-64 h-72 mx-auto bg-gradient-to-b from-purple-100 to-orange-50 rounded-3xl shadow-2xl flex flex-col items-center justify-center p-4'>
                     {/* Image */}
                     <img
-                      src='/assets/mom icons/1.png'
+                      src='/src/assets/mom icons/1.png'
                       alt='Mother cooking'
                       className='w-40 h-40 object-contain mb-4'
                     />
