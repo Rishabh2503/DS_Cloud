@@ -30,7 +30,7 @@ export const Header: React.FC = () => {
           {/* Logo with Mother Theme */}
           <Link to="/" className="flex items-center gap-3 group">
             <div className="w-14 h-14 rounded-full flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-200 transform group-hover:scale-110 relative overflow-hidden">
-              <img src="/src/assets/logo/logo.png" alt="Banarasi Desi Khana" className="w-full h-full object-contain" />
+              <img src="/assets/logo/logo.png" alt="Banarasi Desi Khana" className="w-full h-full object-contain" />
               <div className="absolute -top-1 -right-1 w-4 h-4 bg-yellow-400 rounded-full animate-pulse"></div>
             </div>
             <div className="hidden sm:block">

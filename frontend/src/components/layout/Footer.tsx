@@ -12,7 +12,7 @@ export const Footer: React.FC = () => {
           <div className="lg:col-span-1">
             <div className="flex items-center gap-3 mb-4">
               <div className="w-14 h-14 bg-gradient-to-br from-purple-500 to-orange-500 rounded-full flex items-center justify-center overflow-hidden">
-                <img src="/src/assets/mom icons/3.png" alt="Mother" className="w-full h-full object-contain" />
+                <img src="/assets/mom icons/3.png" alt="Mother" className="w-full h-full object-contain" />
               </div>
               <div>
                 <h3 className="text-xl font-bold text-white">Banarasi Desi Khana</h3>
